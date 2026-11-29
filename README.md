@@ -13,4 +13,4 @@
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://www.youtube.com/watch?v=FMhzyWRZwxg)
 
 ## Good Luck!
-![Spider Man](https://c.tenor.com/M2Qf7zTbHBAAAAAd/tenor.gif)
+![Spider Man](./images/tenor.gif)
